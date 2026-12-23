@@ -4,7 +4,7 @@
 // @version      1.0.0
 // @description  Geminiのレイアウトを崩さずに背景だけを完全な真っ黒にします。
 // @author       zzznu
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        https://gemini.google.com/*
 // @grant        none
 // @run-at       document-start
